@@ -1,0 +1,1 @@
+Migração para o GitLab realizada com sucesso.
